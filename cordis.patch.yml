@@ -1,0 +1,3 @@
+- insert:
+    - id: ui-scale
+      name: '@local/ui-scale'

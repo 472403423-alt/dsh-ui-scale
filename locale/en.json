@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Interface font sizes",
+    "description": "Scales conversation and sidebar text past the built-in 22px cap. Adds Conversation and Sidebar font size rows in General settings; text-only overrides keep the layout intact. Author: 4T影音工作室.",
+    "detail": "docs/DETAIL.md"
+  }
+}
